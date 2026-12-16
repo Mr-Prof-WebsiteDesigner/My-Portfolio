@@ -1,0 +1,141 @@
+/* Nest Hub Max */
+@media screen and (max-width: 1280px) {
+    
+}
+
+/* iPad Pro 13 */
+@media screen and (max-width: 1032px) {
+    #sec3b_inner{
+        font-size: 10px;
+    }
+    
+}
+/* Surface Pro 10 */
+@media screen and (max-width: 960px) {
+    .payment{
+        font-size: 55px;
+    }
+    
+}
+
+/* Surface Pro 7 */
+@media screen and (max-width: 912px) {
+        .myname{
+        font-size: 18px;
+    }
+     #sec3b_inner{
+        font-size: 8px;
+    }
+     #nav-menu1{
+        font-size: 14px;
+    }
+}
+
+/* For Ipad Mini */
+@media screen and (max-width: 768px) {
+  .myname{
+        font-size: 16px;
+    }
+     #sec3b_inner{
+        font-size: 6px;
+    }
+     #nav-menu1{
+        font-size: 12px;
+    }
+
+}
+
+/* For Surface Duo */
+@media screen and (max-width: 540px) {
+    #nav-menu1, #nav-menu2{
+        display: none;
+    }
+    .myname{
+        font-size: 10px;
+    }
+    #menu-burgercontainer{
+        display: flex;
+        width: 10%;
+    } 
+    #sec3b_inner{
+            font-size: 15px;
+        }
+    .sec1box1{
+        width: 98%;
+    }
+    .sec1box2{
+        width: 98%;
+    }
+    #sec1-inner{
+        flex-direction: column;
+    }
+    #sec2-inner{
+        flex-direction: column;
+    }
+    .sec2box1{
+        width: 98%;
+    }
+     .sec2box2{
+        width: 98%;
+    }
+    .sec3boxes{
+        flex-direction: column;
+    }
+    .sec3-boxes{
+        width: 98%;
+    }
+    .info2{
+        width: 98%;
+    }
+    .sec4boxes{
+        flex-direction: column;
+    }
+     .sec4box1a{
+        width: 98%;
+    }
+    #footer{
+        flex-direction: column;
+    }
+    #footer_inner{
+        width: 90%;
+    }
+}
+
+/* For iPhone 14 ProMax */
+@media screen and (max-width: 430px) {
+    
+}
+
+/* For iPhone XR */
+@media screen and (max-width: 414px) {
+    
+}
+/* For Samsung Galaxy S20 Ultra */
+@media screen and (max-width: 412px) {
+    
+}
+
+/* For iPhone 12 Pro */
+@media screen and (max-width: 390px) {
+    
+}
+
+/* For iPhone X */
+@media screen and (max-width: 375px) {
+    
+}
+
+/* For Samsung Galaxy S8+ */
+@media screen and (max-width: 360px) {
+    
+}
+
+/* For Galaxy Z Fold 5 */
+@media screen and (max-width: 344px) {
+    
+}
+
+/* For iPhone 5/SE */
+@media screen and (max-width: 320px) {
+    
+}
